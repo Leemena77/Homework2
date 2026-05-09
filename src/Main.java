@@ -49,19 +49,25 @@ public class Main {
 
         var mass1 = 78.2;
         var mass2 = 82.7;
-        var totalweight = mass1 + mass2;
-        System.out.println("Общая масса = " + totalweight + " кг");
+        var totalWeight = mass1 + mass2;
+        System.out.println("Общая масса = " + totalWeight + " кг");
         var difference = mass2 - mass1;
         System.out.println("Разница между массами бойцов = "  + difference + " кг");
         var result = mass2 % mass1;
         System.out.println("Остаток от деления массы 2 на массу 1 = " + result);
 
-        var totalworkhours = 640;
-        System.out.println(totalworkhours);
-        var workhoursperone = 8;
-        System.out.println(workhoursperone);
-        var totalworkers = totalworkhours / workhoursperone;
-        System.out.println("Всего работников в компании - " + totalworkers + " человек");
+        var totalWorkHours = 640;
+        System.out.println(totalWorkHours);
+        var workHoursPerOne = 8;
+        System.out.println(workHoursPerOne);
+        var totalWorkers = totalWorkHours / workHoursPerOne;
+        System.out.println("Всего работников в компании - " + totalWorkers + " человек");
+
+        var totalWorkers2 = totalWorkers + 94;
+        System.out.println(totalWorkers2 + " работника компании ");
+        var workHoursPerOne2 = totalWorkHours / totalWorkers2;
+        System.out.println("Если в компании работает " + totalWorkers2 + " человек" + ", то всего " + workHoursPerOne2 + " часа работы может быть поделено между сотрудниками");
+
 
 
 
